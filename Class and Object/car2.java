@@ -3,6 +3,7 @@ public class car2 {
         car mycar = new car("BMW");
         System.out.println(mycar.carname);
         System.out.println(car.agee);
+        System.out.println(070);
         
 
     }
