@@ -1,11 +1,9 @@
-
-
 public class car {
     int noOfWheels;
     String color;
     String carname;
     int CurrentFuel;
-    int noOfSeat;
+    int noOfSeat =6;
     int age;
     static int agee = 18;
     public void drive() {
@@ -15,6 +13,7 @@ public class car {
     public car(String carname) {
         this.carname = carname;
         System.out.println("Hello World");
+        
 
     }
     @Override
