@@ -17,6 +17,7 @@ public class IfLadder {
         else   n = ("INVALID NUMBER");
         System.out.println(n);
         
+        sc.close();
         
 
     }
